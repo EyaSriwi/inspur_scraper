@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 25.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="图层_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 90 90" style="enable-background:new 0 0 90 90;" xml:space="preserve">
+<style type="text/css">
+	.st0{clip-path:url(#SVGID_2_);fill:#D9E5F3;}
+	
+		.st1{clip-path:url(#SVGID_2_);fill:none;stroke:#1C5CB0;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+</style>
+<g>
+	<defs>
+		<rect id="SVGID_1_" x="4.62" y="4.84" width="80.77" height="80.33"/>
+	</defs>
+	<clipPath id="SVGID_2_">
+		<use xlink:href="#SVGID_1_"  style="overflow:visible;"/>
+	</clipPath>
+	<circle class="st0" cx="45.41" cy="45.5" r="22.33"/>
+	<path class="st1" d="M11.06,38.3c2.74-13.88,13.69-24.82,27.56-27.56"/>
+	<path class="st1" d="M52.26,10.73c13.9,2.74,24.84,13.69,27.59,27.57"/>
+	<path class="st1" d="M38.62,79.53C24.74,76.79,13.8,65.84,11.06,51.94"/>
+	<path class="st1" d="M79.85,51.94c-2.74,13.9-13.69,24.85-27.59,27.59"/>
+	<polyline class="st1" points="32.5,6.34 40.88,10.37 36.6,19.25 	"/>
+	<polyline class="st1" points="83.88,31.28 80.7,40.01 71.44,36.64 	"/>
+	<polyline class="st1" points="59.9,83.66 51.5,79.68 55.72,70.78 	"/>
+	<polyline class="st1" points="6.12,58.95 10.37,50.68 19.13,55.19 	"/>
+	<path class="st1" d="M40.07,31.47c5.69-2.19,12.19-0.73,16.38,3.7"/>
+	<path class="st1" d="M59.59,40.14c2.2,5.69,0.73,12.2-3.69,16.39"/>
+	<path class="st1" d="M31.39,50.99c-2.19-5.69-0.73-12.19,3.71-16.39"/>
+	<path class="st1" d="M50.92,59.66c-5.69,2.2-12.2,0.73-16.39-3.7"/>
+	<polyline class="st1" points="56.39,29.75 57.1,35.9 50.58,36.66 	"/>
+	<polyline class="st1" points="61.14,56.6 55.02,57.56 54,51.08 	"/>
+	<polyline class="st1" points="34.19,61.52 33.71,55.34 40.26,54.83 	"/>
+	<polyline class="st1" points="29.69,34.43 35.81,33.46 36.84,39.95 	"/>
+</g>
+</svg>

@@ -1,0 +1,1343 @@
+[
+  {
+    "name": "Storage.md",
+    "file_path": "markdowns/Storage.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822489/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Intelligent_Network.md",
+    "file_path": "markdowns/Intelligent_Network.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822491/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Cloud_Operating_System.md",
+    "file_path": "markdowns/Cloud_Operating_System.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822497/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Mobile_Private_Network.md",
+    "file_path": "markdowns/Mobile_Private_Network.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822567/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "All-Optical_Network.md",
+    "file_path": "markdowns/All-Optical_Network.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822569/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "5G_Router.md",
+    "file_path": "markdowns/5G_Router.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822563/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "IoT_Gateways.md",
+    "file_path": "markdowns/IoT_Gateways.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822565/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Edge_Desktop_Cloud.md",
+    "file_path": "markdowns/Edge_Desktop_Cloud.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822561/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Government_Services_Cloud.md",
+    "file_path": "markdowns/Government_Services_Cloud.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822527/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Enterprise_Cloud.md",
+    "file_path": "markdowns/Enterprise_Cloud.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822531/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Industrial_Internet_Platform.md",
+    "file_path": "markdowns/Industrial_Internet_Platform.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822535/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Industrial_Safety.md",
+    "file_path": "markdowns/Industrial_Safety.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822539/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Industrial_Communication.md",
+    "file_path": "markdowns/Industrial_Communication.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822543/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Industrial_Equipment.md",
+    "file_path": "markdowns/Industrial_Equipment.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2829416/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Industrial_Application.md",
+    "file_path": "markdowns/Industrial_Application.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822547/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Industrial_Supply_Chain.md",
+    "file_path": "markdowns/Industrial_Supply_Chain.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822551/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Industry_Internet_Platform.md",
+    "file_path": "markdowns/Industry_Internet_Platform.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822555/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "-Intelligent_ERP_for_Large_Enterprises_GS_Cloud.md",
+    "file_path": "markdowns/-Intelligent_ERP_for_Large_Enterprises_GS_Cloud.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822511/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "-Intelligent_ERP_for_Small_and_Middle_sized_Enterprises_inSuite.md",
+    "file_path": "markdowns/-Intelligent_ERP_for_Small_and_Middle_sized_Enterprises_inSuite.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822515/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "-Professional_Human_Resources_Cloud_Platform_HCM_Cloud.md",
+    "file_path": "markdowns/-Professional_Human_Resources_Cloud_Platform_HCM_Cloud.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822513/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Enterprise_PaaS_Platforms.md",
+    "file_path": "markdowns/Enterprise_PaaS_Platforms.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822501/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "-Inspur_Haiyue_Low_Code_Platform_inBuilder.md",
+    "file_path": "markdowns/-Inspur_Haiyue_Low_Code_Platform_inBuilder.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822503/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "-Inspur_Haiyue_Data_Middle_Platform_in_DataX.md",
+    "file_path": "markdowns/-Inspur_Haiyue_Data_Middle_Platform_in_DataX.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822505/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "-Inspur_Haiyue_Big_Model_inGPT.md",
+    "file_path": "markdowns/-Inspur_Haiyue_Big_Model_inGPT.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822509/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Databases.md",
+    "file_path": "markdowns/Databases.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822517/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Industry_PaaS_Platform.md",
+    "file_path": "markdowns/Industry_PaaS_Platform.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822523/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "UHD_Smart_Display_Terminal.md",
+    "file_path": "markdowns/UHD_Smart_Display_Terminal.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822571/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Interactive_Display_Terminal.md",
+    "file_path": "markdowns/Interactive_Display_Terminal.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822573/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Self-service_Terminal.md",
+    "file_path": "markdowns/Self-service_Terminal.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822575/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Zero_Carbon_Terminal.md",
+    "file_path": "markdowns/Zero_Carbon_Terminal.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822577/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Comprehensive_Data_Management.md",
+    "file_path": "markdowns/Comprehensive_Data_Management.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822967/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Manufacturing.md",
+    "file_path": "markdowns/Manufacturing.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822591/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Metallurgy.md",
+    "file_path": "markdowns/Metallurgy.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822599/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Chemical_Industry.md",
+    "file_path": "markdowns/Chemical_Industry.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822603/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Telecommunications.md",
+    "file_path": "markdowns/Telecommunications.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822607/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Food.md",
+    "file_path": "markdowns/Food.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822611/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Building.md",
+    "file_path": "markdowns/Building.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822613/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Water_Affairs.md",
+    "file_path": "markdowns/Water_Affairs.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822615/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Smart_City.md",
+    "file_path": "markdowns/Smart_City.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822617/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Business.md",
+    "file_path": "markdowns/Business.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822621/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Energy.md",
+    "file_path": "markdowns/Energy.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822625/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Healthcare.md",
+    "file_path": "markdowns/Healthcare.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822629/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Park.md",
+    "file_path": "markdowns/Park.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822631/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Highway.md",
+    "file_path": "markdowns/Highway.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822635/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Urban_Rail.md",
+    "file_path": "markdowns/Urban_Rail.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822641/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Civil_Aviation.md",
+    "file_path": "markdowns/Civil_Aviation.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822647/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Port&Shipping.md",
+    "file_path": "markdowns/Port&Shipping.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822655/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Agriculture.md",
+    "file_path": "markdowns/Agriculture.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822661/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Water_Conservancy.md",
+    "file_path": "markdowns/Water_Conservancy.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822667/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Education.md",
+    "file_path": "markdowns/Education.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822675/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Supply_Chain.md",
+    "file_path": "markdowns/Supply_Chain.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822683/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Software_and_Information_Technology_Outsourcing_Service.md",
+    "file_path": "markdowns/Software_and_Information_Technology_Outsourcing_Service.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822689/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Data_Center_Service.md",
+    "file_path": "markdowns/Data_Center_Service.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822695/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "About_Inspur.md",
+    "file_path": "markdowns/About_Inspur.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822784/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "中文.md",
+    "file_path": "markdowns/中文.md",
+    "version": null,
+    "date": null,
+    "url": "https://www.inspur.com/lcjtww/2312126/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Français.md",
+    "file_path": "markdowns/Français.md",
+    "version": null,
+    "date": null,
+    "url": "https://fr.inspur.com",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "العربية.md",
+    "file_path": "markdowns/العربية.md",
+    "version": null,
+    "date": null,
+    "url": "https://ar.inspur.com",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Español.md",
+    "file_path": "markdowns/Español.md",
+    "version": null,
+    "date": null,
+    "url": "https://es.inspur.com",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Storage.md",
+    "file_path": "markdowns/Storage.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822489/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Intelligent_Network.md",
+    "file_path": "markdowns/Intelligent_Network.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822491/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Cloud_Operating_System.md",
+    "file_path": "markdowns/Cloud_Operating_System.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822497/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "-Intelligent_ERP_for_Large_Enterprises_GS_Cloud.md",
+    "file_path": "markdowns/-Intelligent_ERP_for_Large_Enterprises_GS_Cloud.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822511/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "-Intelligent_ERP_for_Small_and_Middle_sized_Enterprises_inSuite.md",
+    "file_path": "markdowns/-Intelligent_ERP_for_Small_and_Middle_sized_Enterprises_inSuite.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822515/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "-Professional_Human_Resources_Cloud_Platform_HCM_Cloud.md",
+    "file_path": "markdowns/-Professional_Human_Resources_Cloud_Platform_HCM_Cloud.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822513/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Enterprise_PaaS_Platforms.md",
+    "file_path": "markdowns/Enterprise_PaaS_Platforms.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822501/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "-Inspur_Haiyue_Low_Code_Platform_inBuilder.md",
+    "file_path": "markdowns/-Inspur_Haiyue_Low_Code_Platform_inBuilder.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822503/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "-Inspur_Haiyue_Data_Middle_Platform_in_DataX.md",
+    "file_path": "markdowns/-Inspur_Haiyue_Data_Middle_Platform_in_DataX.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822505/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "-Inspur_Haiyue_Intelligent_IoT_Platform_inIoT.md",
+    "file_path": "markdowns/-Inspur_Haiyue_Intelligent_IoT_Platform_inIoT.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822507/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "-Inspur_Haiyue_Big_Model_inGPT.md",
+    "file_path": "markdowns/-Inspur_Haiyue_Big_Model_inGPT.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822509/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Databases.md",
+    "file_path": "markdowns/Databases.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822517/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Industry_PaaS_Platform.md",
+    "file_path": "markdowns/Industry_PaaS_Platform.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822523/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Enterprise_Cloud.md",
+    "file_path": "markdowns/Enterprise_Cloud.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822531/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Industrial_Internet_Platform.md",
+    "file_path": "markdowns/Industrial_Internet_Platform.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822535/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Industrial_Safety.md",
+    "file_path": "markdowns/Industrial_Safety.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822539/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Industrial_Communication.md",
+    "file_path": "markdowns/Industrial_Communication.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822543/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Industrial_Equipment.md",
+    "file_path": "markdowns/Industrial_Equipment.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2829416/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Industrial_Application.md",
+    "file_path": "markdowns/Industrial_Application.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822547/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Industrial_Supply_Chain.md",
+    "file_path": "markdowns/Industrial_Supply_Chain.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822551/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Industry_Internet_Platform.md",
+    "file_path": "markdowns/Industry_Internet_Platform.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822555/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Industrial_Equipment_Health_Management.md",
+    "file_path": "markdowns/Industrial_Equipment_Health_Management.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822557/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Comprehensive_Data_Management.md",
+    "file_path": "markdowns/Comprehensive_Data_Management.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822967/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Mobile_Private_Network.md",
+    "file_path": "markdowns/Mobile_Private_Network.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822567/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "All-Optical_Network.md",
+    "file_path": "markdowns/All-Optical_Network.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822569/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "5G_Router.md",
+    "file_path": "markdowns/5G_Router.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822563/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "IoT_Gateways.md",
+    "file_path": "markdowns/IoT_Gateways.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822565/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Edge_Desktop_Cloud.md",
+    "file_path": "markdowns/Edge_Desktop_Cloud.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822561/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "UHD_Smart_Display_Terminal.md",
+    "file_path": "markdowns/UHD_Smart_Display_Terminal.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822571/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Interactive_Display_Terminal.md",
+    "file_path": "markdowns/Interactive_Display_Terminal.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822573/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Self-service_Terminal.md",
+    "file_path": "markdowns/Self-service_Terminal.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822575/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Zero_Carbon_Terminal.md",
+    "file_path": "markdowns/Zero_Carbon_Terminal.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822577/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Manufacturing.md",
+    "file_path": "markdowns/Manufacturing.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822591/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Metallurgy.md",
+    "file_path": "markdowns/Metallurgy.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822599/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Chemical_Industry.md",
+    "file_path": "markdowns/Chemical_Industry.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822603/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Telecommunications.md",
+    "file_path": "markdowns/Telecommunications.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822607/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Food.md",
+    "file_path": "markdowns/Food.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822611/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Building.md",
+    "file_path": "markdowns/Building.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822613/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Water_Affairs.md",
+    "file_path": "markdowns/Water_Affairs.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822615/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Smart_City.md",
+    "file_path": "markdowns/Smart_City.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822617/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Business.md",
+    "file_path": "markdowns/Business.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822621/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Energy.md",
+    "file_path": "markdowns/Energy.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822625/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Healthcare.md",
+    "file_path": "markdowns/Healthcare.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822629/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Park.md",
+    "file_path": "markdowns/Park.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822631/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Highway.md",
+    "file_path": "markdowns/Highway.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822635/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Urban_Rail.md",
+    "file_path": "markdowns/Urban_Rail.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822641/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Civil_Aviation.md",
+    "file_path": "markdowns/Civil_Aviation.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822647/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Port&Shipping.md",
+    "file_path": "markdowns/Port&Shipping.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822655/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Agriculture.md",
+    "file_path": "markdowns/Agriculture.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822661/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Water_Conservancy.md",
+    "file_path": "markdowns/Water_Conservancy.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822667/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Education.md",
+    "file_path": "markdowns/Education.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822675/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Supply_Chain.md",
+    "file_path": "markdowns/Supply_Chain.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822683/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Software_and_Information_Technology_Outsourcing_Service.md",
+    "file_path": "markdowns/Software_and_Information_Technology_Outsourcing_Service.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822689/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Data_Center_Service.md",
+    "file_path": "markdowns/Data_Center_Service.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822695/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "About_Inspur.md",
+    "file_path": "markdowns/About_Inspur.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822784/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "中文.md",
+    "file_path": "markdowns/中文.md",
+    "version": null,
+    "date": null,
+    "url": "https://www.inspur.com/lcjtww/2312126/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Français.md",
+    "file_path": "markdowns/Français.md",
+    "version": null,
+    "date": null,
+    "url": "https://fr.inspur.com",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "العربية.md",
+    "file_path": "markdowns/العربية.md",
+    "version": null,
+    "date": null,
+    "url": "https://ar.inspur.com",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Español.md",
+    "file_path": "markdowns/Español.md",
+    "version": null,
+    "date": null,
+    "url": "https://es.inspur.com",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "More.md",
+    "file_path": "markdowns/More.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822489/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "More.md",
+    "file_path": "markdowns/More.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822571/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "More.md",
+    "file_path": "markdowns/More.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822577/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "More.md",
+    "file_path": "markdowns/More.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822535/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Manufacturing.md",
+    "file_path": "markdowns/Manufacturing.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822591/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Metallurgy.md",
+    "file_path": "markdowns/Metallurgy.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822599/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Chemical_Industry.md",
+    "file_path": "markdowns/Chemical_Industry.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822603/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Telecommunications.md",
+    "file_path": "markdowns/Telecommunications.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822607/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Food.md",
+    "file_path": "markdowns/Food.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822611/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Building.md",
+    "file_path": "markdowns/Building.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822613/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Water_Affairs.md",
+    "file_path": "markdowns/Water_Affairs.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822615/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Smart_City.md",
+    "file_path": "markdowns/Smart_City.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822617/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Business.md",
+    "file_path": "markdowns/Business.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822621/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Energy.md",
+    "file_path": "markdowns/Energy.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822625/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Healthcare.md",
+    "file_path": "markdowns/Healthcare.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822629/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Park.md",
+    "file_path": "markdowns/Park.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822631/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Highway.md",
+    "file_path": "markdowns/Highway.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822635/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Urban_Rail.md",
+    "file_path": "markdowns/Urban_Rail.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822641/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Civil_Aviation.md",
+    "file_path": "markdowns/Civil_Aviation.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822647/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Port&Shipping.md",
+    "file_path": "markdowns/Port&Shipping.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822655/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Agriculture.md",
+    "file_path": "markdowns/Agriculture.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822661/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Water_Conservancy.md",
+    "file_path": "markdowns/Water_Conservancy.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822667/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Education.md",
+    "file_path": "markdowns/Education.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822675/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Supply_Chain.md",
+    "file_path": "markdowns/Supply_Chain.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822683/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Software_and_Information_Technology_Outsourcing_Service.md",
+    "file_path": "markdowns/Software_and_Information_Technology_Outsourcing_Service.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822689/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Data_Center_Service.md",
+    "file_path": "markdowns/Data_Center_Service.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822695/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Privacy_Policy.md",
+    "file_path": "markdowns/Privacy_Policy.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/en/2822893/index.html",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "CIP_Register_Number_of_Shandong__05019369.md",
+    "file_path": "markdowns/CIP_Register_Number_of_Shandong__05019369.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/#",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Register_Number_of_Public_Security_Net_of_Shandong__37010202001184.md",
+    "file_path": "markdowns/Register_Number_of_Public_Security_Net_of_Shandong__37010202001184.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/#",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Semiconductor_Laser.md",
+    "file_path": "markdowns/Semiconductor_Laser.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/eportal/ui?pageId=2822583",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "Laser_Complete_Machine.md",
+    "file_path": "markdowns/Laser_Complete_Machine.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/eportal/ui?pageId=2822585",
+    "language": null,
+    "description": null
+  },
+  {
+    "name": "LED_Chips.md",
+    "file_path": "markdowns/LED_Chips.md",
+    "version": null,
+    "date": null,
+    "url": "https://en.inspur.com/eportal/ui?pageId=2822587",
+    "language": null,
+    "description": null
+  }
+]
